@@ -28,8 +28,10 @@ All responses are in JSON format.
 |------|---------|
 | 200 | Success |
 | 201 | Record created |
+| 204 | Deleted, no content returned |
 | 400 | Bad request |
 | 401 | Unauthorized |
+| 403 | Forbidden |
 | 404 | Not found |
 | 500 | Server error |
 

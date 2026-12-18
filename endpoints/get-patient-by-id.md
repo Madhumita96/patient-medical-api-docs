@@ -1,3 +1,5 @@
+# GET /api/patients/{id}
+
 Retrieve a single patient's detailed information.
 
 ---
@@ -26,10 +28,14 @@ curl -X GET "https://api.example.com/v1/api/patients/101" \
   "diagnosis": "Hypertension"
 }
 ```
-## Error Responses
+## Error responses
 
-404 Not Found
+### 401 Unauthorized
+```
+{ "error": "Missing or invalid token" }
+```
+
+### 404 Not Found
 ```
 { "error": "Patient not found" }
-
 ```
